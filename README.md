@@ -1,6 +1,6 @@
 # Transformer Perspective
 
-This repository contains two sets of experiments on attention and Gaussian process prediction. Both use R and C++.
+This repository contains two sets of experiments on attention and Gaussian process prediction. Both use R and C++. LLMs were used to help prepare these files.
 
 | Experiment | Comparison | Setup and instructions |
 | --- | --- | --- |
