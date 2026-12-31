@@ -9,7 +9,7 @@ This repository contains two sets of experiments on attention and Gaussian proce
 
 ## Running the experiments
 
-Follow the setup instructions in the relevant guide first. Run each script from its own project directory so that it can find its source files and data.
+Follow the setup instructions in the relevant guide first to install the required packages and download the OpenWebText dataset. Then run the following two main files run_experiment_openwebtext.R and run_experiments_functions_pred.R in RStudio.
 
 ### Language modeling
 
